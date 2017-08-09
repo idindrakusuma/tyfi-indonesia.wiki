@@ -1,0 +1,1 @@
+Ini Halaman Dokumentasi, berisi mengenai Berbagai fungsi pada web
